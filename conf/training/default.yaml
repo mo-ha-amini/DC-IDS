@@ -1,0 +1,33 @@
+episodes: 310
+steps_per_episode: 100
+batch_size: 128
+gamma: 0.99
+tau: 0.005
+target_update_freq: 10
+use_double_dqn: true
+
+lr_q_rl: 0.0002
+lr_prior: 0.0001
+lr_generator: 0.0001
+generator_epochs: 60
+
+# KL(q||p) behavior (paper Eq. 5)
+# If true, compute prior KL without clamping log-variances
+prior_kl_raw: true
+# Set to a float to clip prior grads; set to null to disable
+prior_grad_clip_norm: null
+
+epsilon_start: 0.9
+epsilon_end: 0.1
+epsilon_decay_rate: 0.97
+
+replay_buffer_size: 100000
+min_buffer_size: 1000
+
+evt_tail_size: 0.1
+evt_decision_threshold: 0.10
+evt_q: 0.90
+evt_target_known_fpr: 0.01
+evt_per_class: false
+evt_calibration_method: quantile  # 'quantile' (preferred) or 'grid'
+evt_delta_grid: [1e-6, 0.99, 200]

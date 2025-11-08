@@ -1,0 +1,20 @@
+raw_data: "data/raw/Train_Test_Windows_10.csv"
+processed_dir: "data/processed"
+
+model_dir: "models"
+figures_dir: "figures"
+logs_dir: "logs"
+scaler: "${paths.processed_dir}/minmax_scaler.pkl"
+train_data: "${paths.processed_dir}/train.pt"
+val_data: "${paths.processed_dir}/val.pt"
+test_data: "${paths.processed_dir}/test.pt"
+class_names: "${paths.processed_dir}/class_names.json"
+
+prior_network: "models/prior_network.pt"
+recognition_network: "models/recognition_network.pt"
+value_network_main: "models/value_network_main.pt"
+generation_network: "models/generation_network.pt"
+evt_model: "models/evt_model.pkl"
+evt_meta: "models/evt_meta.pkl"
+
+log_file: "${paths.logs_dir}/dcids_run.log"

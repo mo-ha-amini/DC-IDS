@@ -1,0 +1,18 @@
+label_col: "type"
+
+binary_label_col: "label"   # e.g., "label" or "is_attack"
+
+known_classes:
+  - normal
+  - ddos
+  - password
+  - xss
+
+unknown_classes:
+  - dos
+  - injection
+  - scanning
+  - mitm
+
+test_size: 0.2
+val_frac_from_train_known: 0.15

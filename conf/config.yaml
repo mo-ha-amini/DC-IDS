@@ -1,0 +1,23 @@
+defaults:
+  - model: dcids
+  - training: default
+  - paths: default
+  - task: default
+  - data: classes
+  - _self_
+
+project_name: "DC-IDS"
+seed: 42
+
+# hydra:
+#   run:
+#     dir: .
+#   output_subdir: null
+  # job_logging:
+  #   root:
+  #     handlers: [console]
+  #   handlers:
+  #     console:
+  #       class: logging.StreamHandler
+  #       formatter: hydra
+  #       stream: ext://sys.stdout

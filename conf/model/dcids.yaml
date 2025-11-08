@@ -1,0 +1,3 @@
+state_dim: 105
+latent_dim: 8
+num_actions: 4
